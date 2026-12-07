@@ -1,0 +1,39 @@
+# Build and packaging outputs
+/dist/
+*.zip
+target/
+
+# Temporary workspace, staging, and QA outputs
+/tmp/
+/.tmp/
+/runtime/
+/qa-artifacts/
+plugins/*/.staging/
+
+# Local SQLite databases and logs
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+
+# Python and Node caches
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
