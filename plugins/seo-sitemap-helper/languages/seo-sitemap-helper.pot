@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Validates canonical URLs, title lengths, and meta descriptions at publish time inside the Boa JS worker, provides filter:seo/head canonical normalization, and exposes an Admin SEO Audit view."
+msgstr ""
+
+msgid "Run Canonical & Meta Audit"
+msgstr ""
+
+msgid "Canonical Base Origin"
+msgstr ""
+
+msgid "Require Trailing Slash on Canonical URLs"
+msgstr ""
+
+msgid "Minimum Meta Description Length"
+msgstr ""
+
+msgid "Maximum Meta Description Length"
+msgstr ""
+
+msgid "Content Types to Audit (CSV)"
+msgstr ""
+
+msgid "SEO Canonical Audit"
+msgstr ""
+
+msgid "SEO Audit"
+msgstr ""
+
+msgid "Inspect publish-time canonical URL and meta description diagnostics."
+msgstr ""
+
+msgid "SEO Canonical & Metadata Audit"
+msgstr ""
+
+msgid "No audit findings recorded yet. Run the Canonical & Meta Audit action from Plugins or the Dashboard widget."
+msgstr ""
+
+msgid "Publish-time canonical URL, title, and meta description verification inside the Boa JS worker."
+msgstr ""

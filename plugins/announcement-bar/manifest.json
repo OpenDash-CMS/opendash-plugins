@@ -1,0 +1,127 @@
+{
+  "id": "announcement-bar",
+  "version": "1.0.0",
+  "api_version": 1,
+  "manifest_schema": 4,
+  "min_host_version": "0.2.0",
+  "text_domain": "announcement-bar",
+  "name": "Announcement Bar",
+  "description": "Displays a customizable, dismissible site-wide announcement banner via filter:render/footer using self-hosted Schema 4 public assets and zero external CDNs.",
+  "entrypoint": "plugin.js",
+  "public_assets": [
+    "assets/announcement-bar.css",
+    "assets/announcement-bar.mjs"
+  ],
+  "filters": [
+    "filter:render/footer"
+  ],
+  "render_cache": "global",
+  "permissions": {
+    "sqlite": [
+      "kv_read",
+      "kv_write"
+    ],
+    "plugin_settings_read": true,
+    "render_trusted_html": true
+  },
+  "routes": [
+    {
+      "id": "status",
+      "method": "GET",
+      "path": "/status",
+      "access": "public",
+      "mount": "scoped",
+      "capabilities": [
+        "kv_read",
+        "plugin_settings_read"
+      ],
+      "cache": "none"
+    }
+  ],
+  "actions": [
+    {
+      "id": "reset_banner_state",
+      "title": "Bump Banner Revision",
+      "required_role": "admin",
+      "capabilities": [
+        "kv_read",
+        "kv_write",
+        "log"
+      ]
+    }
+  ],
+  "settings_schema": [
+    {
+      "key": "enabled",
+      "label": "Enable Announcement Bar",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "badge_text",
+      "label": "Badge Label",
+      "type": "text",
+      "default": "Release"
+    },
+    {
+      "key": "message",
+      "label": "Announcement Message",
+      "type": "text",
+      "default": "OpenDash CMS v0.2.1 is now available with Cloud Library templates and signed updates."
+    },
+    {
+      "key": "cta_label",
+      "label": "Action Button Label",
+      "type": "text",
+      "default": "View Releases"
+    },
+    {
+      "key": "cta_url",
+      "label": "Action Button URL",
+      "type": "text",
+      "default": "/releases"
+    },
+    {
+      "key": "tone",
+      "label": "Banner Visual Tone",
+      "type": "select",
+      "default": "contrast",
+      "options": [
+        {
+          "value": "contrast",
+          "label": "Contrast (Dark)"
+        },
+        {
+          "value": "primary",
+          "label": "Primary Brand"
+        },
+        {
+          "value": "subtle",
+          "label": "Subtle Surface"
+        }
+      ]
+    },
+    {
+      "key": "position",
+      "label": "Placement",
+      "type": "select",
+      "default": "bottom",
+      "options": [
+        {
+          "value": "bottom",
+          "label": "Bottom Floating Bar"
+        },
+        {
+          "value": "top",
+          "label": "Top Utility Strip"
+        }
+      ]
+    },
+    {
+      "key": "dismissible",
+      "label": "Allow Visitor Dismiss",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}
