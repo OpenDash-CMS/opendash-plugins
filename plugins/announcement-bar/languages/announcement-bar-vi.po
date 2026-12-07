@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgid "Displays a customizable, dismissible site-wide announcement banner via filter:render/footer using self-hosted Schema 4 public assets and zero external CDNs."
+msgstr "Hiển thị thanh thông báo toàn trang có thể tùy chỉnh và đóng mở qua filter:render/footer với tài nguyên tĩnh Schema 4 tự lưu trữ, không dùng CDN ngoài."
+
+msgid "Bump Banner Revision"
+msgstr "Tăng phiên bản thông báo"
+
+msgid "Enable Announcement Bar"
+msgstr "Bật thanh thông báo"
+
+msgid "Badge Label"
+msgstr "Nhãn huy hiệu"
+
+msgid "Announcement Message"
+msgstr "Nội dung thông báo"
+
+msgid "Action Button Label"
+msgstr "Nhãn nút hành động"
+
+msgid "Action Button URL"
+msgstr "Đường dẫn nút hành động"
+
+msgid "Banner Visual Tone"
+msgstr "Tông màu hiển thị"
+
+msgid "Placement"
+msgstr "Vị trí hiển thị"
+
+msgid "Allow Visitor Dismiss"
+msgstr "Cho phép khách truy cập đóng thông báo"
+
+msgid "Site Announcement"
+msgstr "Thông báo trang web"
+
+msgid "Dismiss announcement"
+msgstr "Đóng thông báo"

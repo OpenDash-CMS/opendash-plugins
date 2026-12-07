@@ -1,9 +1,16 @@
 # OpenDash Plugins
 
-Official and showcase first-party **OpenDash CMS Plugins (`Plugin V1–V4`)** (`manifest_schema: 1..=4`), covering both zero-build Boa JS (`plugin.js`) and compiled Wasmi (`plugin.wasm`) packages.
+Official and showcase first-party **OpenDash CMS Plugins (`Plugin V1–V4`)** (`manifest_schema: 1..=4`), covering both zero-build Boa JS (`plugin.js`) and compiled Wasmi (`plugin.wasm`) packages from [OpenDash-CMS/opendash-plugins](https://github.com/OpenDash-CMS/opendash-plugins).
 
 - **Authoring Guide & Rules:** [AGENTS.md](AGENTS.md)
 - **Plugin Package Layout:** [plugins/README.md](plugins/README.md)
+
+## Official Plugin Catalog (`manifest_schema: 4`)
+
+| Slug | Version | Runtime | Summary | Source |
+| :--- | :---: | :---: | :--- | :--- |
+| `seo-sitemap-helper` | `1.2.0` | `js` | Publish-time canonical URL, title, and meta description audit + `filter:seo/head` normalization + Admin SEO Audit view | [plugins/seo-sitemap-helper](plugins/seo-sitemap-helper/README.md) |
+| `announcement-bar` | `1.0.0` | `js` | Customizable, dismissible site-wide banner via `filter:render/footer` and self-hosted `public_assets` CSS/JS | [plugins/announcement-bar](plugins/announcement-bar/README.md) |
 
 ## Repository Structure
 
@@ -47,7 +54,7 @@ $OPENDASH_BIN = if ($env:OPENDASH_BIN) { $env:OPENDASH_BIN } else { "..\opendash
 
 ## Skills (`opendash-theme-kit`)
 
-When authoring plugins outside the core `opendash-cms` repository, install the `opendash-theme-kit` bundle from `repos/opendash-cms/cms/packages/opendash-theme-kit` (which includes `opendash-plugin-authoring`) into `~/.gemini/config/plugins/opendash-theme-kit`:
+When authoring plugins outside the core `opendash-cms` repository, install the `opendash-theme-kit` bundle from [opendash-cms/cms/packages/opendash-theme-kit](https://github.com/OpenDash-CMS/opendash-cms/tree/main/cms/packages/opendash-theme-kit) (which includes `opendash-plugin-authoring`) into `~/.gemini/config/plugins/opendash-theme-kit`:
 
 ```bash
 python3 ../opendash-cms/cms/packages/opendash-theme-kit/pack-plugin.py --out ~/.gemini/config/plugins/opendash-theme-kit

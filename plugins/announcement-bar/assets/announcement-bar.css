@@ -1,0 +1,138 @@
+.od-ann-bar {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  z-index: 60;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  box-shadow: 0 12px 32px rgba(9, 20, 38, 0.18);
+  font-family: inherit;
+}
+
+.od-ann-bar--bottom {
+  bottom: 16px;
+}
+
+.od-ann-bar--top {
+  top: 12px;
+}
+
+.od-ann-bar--contrast {
+  background: #091426;
+  color: #f8fafc;
+}
+
+.od-ann-bar--primary {
+  background: var(--od-color-primary, #1d4ed8);
+  color: var(--od-color-primary-text, #ffffff);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.od-ann-bar--subtle {
+  background: var(--od-color-surface-alt, #f1f5f9);
+  color: var(--od-color-text, #0f172a);
+}
+
+.od-ann-bar[hidden] {
+  display: none;
+}
+
+.od-ann-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.od-ann-copy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.od-ann-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  background: rgba(37, 99, 235, 0.22);
+  color: inherit;
+  border: 1px solid currentColor;
+  flex-shrink: 0;
+}
+
+.od-ann-msg {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.od-ann-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.od-ann-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  background: #ffffff;
+  color: #091426;
+}
+
+.od-ann-bar--subtle .od-ann-cta {
+  background: #091426;
+  color: #ffffff;
+}
+
+.od-ann-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.od-ann-cta:focus-visible,
+.od-ann-close:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media (max-width: 520px) {
+  .od-ann-bar {
+    left: 10px;
+    right: 10px;
+  }
+
+  .od-ann-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

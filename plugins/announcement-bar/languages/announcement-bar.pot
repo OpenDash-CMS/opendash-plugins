@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Displays a customizable, dismissible site-wide announcement banner via filter:render/footer using self-hosted Schema 4 public assets and zero external CDNs."
+msgstr ""
+
+msgid "Bump Banner Revision"
+msgstr ""
+
+msgid "Enable Announcement Bar"
+msgstr ""
+
+msgid "Badge Label"
+msgstr ""
+
+msgid "Announcement Message"
+msgstr ""
+
+msgid "Action Button Label"
+msgstr ""
+
+msgid "Action Button URL"
+msgstr ""
+
+msgid "Banner Visual Tone"
+msgstr ""
+
+msgid "Placement"
+msgstr ""
+
+msgid "Allow Visitor Dismiss"
+msgstr ""
+
+msgid "Site Announcement"
+msgstr ""
+
+msgid "Dismiss announcement"
+msgstr ""

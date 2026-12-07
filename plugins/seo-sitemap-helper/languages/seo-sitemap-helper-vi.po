@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgid "Validates canonical URLs, title lengths, and meta descriptions at publish time inside the Boa JS worker, provides filter:seo/head canonical normalization, and exposes an Admin SEO Audit view."
+msgstr "Kiểm tra URL chuẩn (canonical), độ dài tiêu đề và mô tả meta khi xuất bản trong worker Boa JS, hỗ trợ chuẩn hóa qua filter:seo/head và trang kiểm tra SEO trong Admin."
+
+msgid "Run Canonical & Meta Audit"
+msgstr "Chạy kiểm tra Canonical & Meta"
+
+msgid "Canonical Base Origin"
+msgstr "Tên miền gốc Canonical"
+
+msgid "Require Trailing Slash on Canonical URLs"
+msgstr "Bắt buộc dấu gạch chéo cuối URL Canonical"
+
+msgid "Minimum Meta Description Length"
+msgstr "Độ dài tối thiểu của Meta Description"
+
+msgid "Maximum Meta Description Length"
+msgstr "Độ dài tối đa của Meta Description"
+
+msgid "Content Types to Audit (CSV)"
+msgstr "Loại nội dung cần kiểm tra (CSV)"
+
+msgid "SEO Canonical Audit"
+msgstr "Kiểm tra Canonical SEO"
+
+msgid "SEO Audit"
+msgstr "Kiểm tra SEO"
+
+msgid "Inspect publish-time canonical URL and meta description diagnostics."
+msgstr "Xem chẩn đoán URL chuẩn và mô tả meta khi xuất bản."
+
+msgid "SEO Canonical & Metadata Audit"
+msgstr "Kiểm tra Canonical & Metadata SEO"
+
+msgid "No audit findings recorded yet. Run the Canonical & Meta Audit action from Plugins or the Dashboard widget."
+msgstr "Chưa có cảnh báo nào. Hãy chạy thao tác kiểm tra Canonical & Meta từ mục Plugin hoặc widget Bảng điều khiển."
+
+msgid "Publish-time canonical URL, title, and meta description verification inside the Boa JS worker."
+msgstr "Xác minh URL chuẩn, tiêu đề và mô tả meta khi xuất bản trong worker Boa JS."
