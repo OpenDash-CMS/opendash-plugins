@@ -25,3 +25,10 @@ This repository hosts standalone OpenDash CMS `Plugin V1–V4` packages. Review 
 
 - **Binary Discovery:** Resolve the OpenDash CLI via `OPENDASH_BIN` or the sibling workspace build inside `opendash-workspace/repos/{opendash-cms,opendash-plugins}`: `../opendash-cms/cms/target/debug/opendash` (macOS/Linux) or `../opendash-cms/cms/target/debug/opendash.exe` (Windows).
 - **Contract Probe:** Run `"$OPENDASH_BIN" docs --ai` and `"$OPENDASH_BIN" schema plugin` (or read MCP resources `opendash://docs/ai` and `opendash://schemas/plugin`) before writing new manifests or handlers.
+
+## 5. Response Summary Protocol (Mandatory)
+
+- **Required block at the end of every response:** Always conclude with a `Bước tiếp theo (Next Step)` section containing 3 concise items:
+  - **Đã xong (Done):** Summary of completed work with relevant file paths, PR links, branch, or commit SHA.
+  - **Đang chờ (Waiting):** What decision, review, or input is awaited and from whom (write `"Không có"` / `"None"` if unblocked).
+  - **Bước tiếp theo đề xuất (Suggested Next Step):** 1–2 concrete actionable next steps with a clear default recommendation (avoid passive endings).
