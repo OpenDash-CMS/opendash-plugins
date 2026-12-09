@@ -4,6 +4,7 @@ Official and showcase first-party **OpenDash CMS Plugins (`Plugin V1–V4`)** (`
 
 - **Authoring Guide & Rules:** [AGENTS.md](AGENTS.md)
 - **Plugin Package Layout:** [plugins/README.md](plugins/README.md)
+- **EGM Design Specifications:** [docs/designs/SITEMAP.md](docs/designs/SITEMAP.md)
 
 ## Official Plugin Catalog (`manifest_schema: 4`)
 
@@ -16,8 +17,12 @@ Official and showcase first-party **OpenDash CMS Plugins (`Plugin V1–V4`)** (`
 
 ```text
 opendash-plugins/
+├── .agents/
+│   └── skills/opendash-plugins-elephant/  # EGM context loader skill
 ├── README.md                  # Repository overview and CLI quickstart
-├── AGENTS.md                  # Plugin V1-V4 authoring, security, and QA rules
+├── AGENTS.md                  # EGM workflow, Plugin V1-V4 authoring, security, and QA rules
+├── docs/designs/              # EGM design specs & SITEMAP.md
+├── scripts/check-plans.py     # Markdown links & EGM spec gate validator
 ├── plugins/
 │   ├── README.md              # Per-plugin package specification
 │   └── <slug>/                # Self-contained Plugin V1-V4 package
